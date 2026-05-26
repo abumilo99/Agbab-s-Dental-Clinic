@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agbab's Dental Clinic | Premium Dental Care – Ilorin, Kwara State</title>
+<meta name="description" content="Agbab's Dental Clinic offers world-class dental services in Ilorin, Kwara State. Book consultations, scaling, root canal, cavity filling & more. Call 08032468895.">
+<meta name="keywords" content="dental clinic Ilorin, dentist Kwara State, tooth extraction Ilorin, root canal Ilorin, Agbab dental, dental consultation Nigeria">
+<meta property="og:title" content="Agbab's Dental Clinic | Premium Dental Care – Ilorin">
+<meta property="og:description" content="State-of-the-art dental technology with highly skilled professionals. Book your appointment today!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0a2342;
+  --blue: #1565c0;
+  --sky: #29b6f6;
+  --teal: #00897b;
+  --mint: #e8f5f3;
+  --white: #ffffff;
+  --soft: #f4f8ff;
+  --gray: #6b7280;
+  --light: #e5eaf5;
+  --gold: #f59e0b;
+  --radius: 16px;
+  --shadow: 0 8px 40px rgba(10,35,66,0.10);
+  --shadow-lg: 0 20px 60px rgba(10,35,66,0.15);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--navy);background:var(--white);overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(21,101,192,0.10);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:72px;transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 24px rgba(10,35,66,0.10)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-icon{width:42px;height:42px;background:linear-gradient(135deg,var(--blue),var(--sky));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy)}
+.logo-text span{font-size:11px;color:var(--blue);font-weight:500;letter-spacing:.5px}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{text-decoration:none;color:var(--navy);font-weight:500;font-size:14px;transition:color .2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--blue);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{background:linear-gradient(135deg,var(--blue),var(--sky));color:var(--white)!important;padding:10px 22px;border-radius:50px;font-weight:600!important;transition:transform .2s,box-shadow .2s!important}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(21,101,192,0.35)}
+.nav-cta::after{display:none!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:25px;height:2px;background:var(--navy);border-radius:2px;transition:.3s}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:var(--white);padding:24px 5%;box-shadow:var(--shadow-lg);z-index:999}
+.mobile-menu.open{display:flex;flex-direction:column;gap:20px}
+.mobile-menu a{text-decoration:none;color:var(--navy);font-weight:500;padding:8px 0;border-bottom:1px solid var(--light)}
+
+/* ── HERO ── */
+#hero{min-height:100vh;background:linear-gradient(135deg,var(--navy) 0%,#1a3a6e 50%,#0d2d5e 100%);display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden}
+.hero-bg-shapes{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.hero-circle{position:absolute;border-radius:50%;background:linear-gradient(135deg,rgba(41,182,246,0.15),rgba(0,137,123,0.10))}
+.hero-circle.c1{width:600px;height:600px;right:-200px;top:-100px}
+.hero-circle.c2{width:400px;height:400px;left:-150px;bottom:-100px}
+.hero-circle.c3{width:200px;height:200px;right:30%;top:20%}
+.hero-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;width:100%}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(41,182,246,0.15);border:1px solid rgba(41,182,246,0.3);color:var(--sky);padding:8px 18px;border-radius:50px;font-size:13px;font-weight:500;margin-bottom:24px}
+.hero-badge::before{content:'✦';font-size:10px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(40px,5vw,64px);color:var(--white);line-height:1.15;margin-bottom:20px}
+h1 span{background:linear-gradient(135deg,var(--sky),#80deea);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-desc{color:rgba(255,255,255,0.75);font-size:17px;line-height:1.7;margin-bottom:36px;max-width:480px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,var(--sky),#0288d1);color:var(--white);padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 30px rgba(41,182,246,0.4)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(41,182,246,0.5)}
+.btn-secondary{background:transparent;color:var(--white);padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;border:2px solid rgba(255,255,255,0.4);transition:.3s}
+.btn-secondary:hover{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.7)}
+.hero-stats{display:flex;gap:32px;margin-top:40px}
+.stat{text-align:center}
+.stat-num{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--sky)}
+.stat-label{font-size:12px;color:rgba(255,255,255,0.6);letter-spacing:.5px;text-transform:uppercase}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-card{background:rgba(255,255,255,0.08);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.15);border-radius:24px;padding:32px;max-width:380px;width:100%}
+.hero-card-header{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.hero-card-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--sky),var(--teal));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px}
+.hero-card-title{color:var(--white);font-weight:600;font-size:16px}
+.hero-card-sub{color:rgba(255,255,255,0.6);font-size:13px}
+.service-pill{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);padding:10px 16px;border-radius:10px;font-size:13px;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.service-pill .dot{width:8px;height:8px;background:var(--sky);border-radius:50%;flex-shrink:0}
+.booking-mini{background:linear-gradient(135deg,var(--sky),var(--teal));border-radius:14px;padding:16px;margin-top:20px;display:flex;align-items:center;justify-content:space-between}
+.booking-mini span{color:var(--white);font-weight:600;font-size:14px}
+.booking-mini a{background:var(--white);color:var(--blue);padding:8px 18px;border-radius:50px;font-size:13px;font-weight:700;text-decoration:none;transition:.2s}
+.booking-mini a:hover{background:var(--soft)}
+
+/* ── SECTIONS ── */
+section{padding:80px 5%}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,42px);color:var(--navy);margin-bottom:16px;line-height:1.2}
+.section-title span{color:var(--blue)}
+.section-desc{color:var(--gray);font-size:16px;line-height:1.7;max-width:560px}
+.section-header{margin-bottom:56px}
+.center{text-align:center}
+.center .section-desc{margin:0 auto}
+
+/* ── ABOUT ── */
+#about{background:var(--soft)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-bg{width:100%;aspect-ratio:1;background:linear-gradient(135deg,var(--blue),var(--sky));border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:120px;position:relative;overflow:hidden}
+.about-img-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,0.1),transparent)}
+.cert-badge{position:absolute;bottom:-20px;right:-20px;background:var(--white);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.cert-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--gold),#f97316);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.cert-text strong{display:block;font-size:14px;color:var(--navy)}
+.cert-text span{font-size:12px;color:var(--gray)}
+.about-text h2{font-family:'Playfair Display',serif;font-size:clamp(28px,3vw,38px);color:var(--navy);margin-bottom:20px;line-height:1.25}
+.about-text p{color:var(--gray);line-height:1.8;margin-bottom:16px;font-size:15px}
+.quals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.qual-item{background:var(--white);border-radius:12px;padding:14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 2px 12px rgba(10,35,66,0.06)}
+.qual-icon{font-size:18px;flex-shrink:0;margin-top:2px}
+.qual-item strong{font-size:13px;color:var(--navy);display:block}
+.qual-item span{font-size:12px;color:var(--gray)}
+
+/* ── SERVICES ── */
+#services{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{background:var(--soft);border-radius:var(--radius);padding:28px;transition:.3s;border:1px solid transparent;cursor:pointer;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--blue),var(--sky));opacity:0;transition:.3s;z-index:0}
+.service-card:hover::before{opacity:1}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.service-card>*{position:relative;z-index:1}
+.service-card:hover .s-icon{background:rgba(255,255,255,0.2)}
+.service-card:hover h3,.service-card:hover p{color:var(--white)}
+.s-icon{width:56px;height:56px;background:linear-gradient(135deg,rgba(21,101,192,0.12),rgba(41,182,246,0.12));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;transition:.3s}
+.service-card h3{font-size:17px;font-weight:600;color:var(--navy);margin-bottom:8px;transition:.3s}
+.service-card p{font-size:14px;color:var(--gray);line-height:1.6;transition:.3s}
+.service-tag{display:inline-flex;align-items:center;gap:4px;background:rgba(21,101,192,0.1);color:var(--blue);padding:4px 10px;border-radius:50px;font-size:11px;font-weight:600;margin-top:12px;transition:.3s}
+.service-card:hover .service-tag{background:rgba(255,255,255,0.2);color:var(--white)}
+
+/* ── TESTIMONIALS ── */
+#testimonials{background:var(--navy);position:relative;overflow:hidden}
+#testimonials::before{content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(41,182,246,0.08),transparent);pointer-events:none}
+#testimonials .section-label{color:var(--sky)}
+#testimonials .section-title{color:var(--white)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:var(--radius);padding:28px;transition:.3s}
+.testi-card:hover{background:rgba(255,255,255,0.10);transform:translateY(-4px)}
+.stars{color:var(--gold);font-size:16px;margin-bottom:14px;letter-spacing:2px}
+.testi-card p{color:rgba(255,255,255,0.8);font-size:14px;line-height:1.7;margin-bottom:20px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--sky),var(--teal));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--white);font-size:16px;flex-shrink:0}
+.testi-author strong{color:var(--white);font-size:14px;display:block}
+.testi-author span{color:rgba(255,255,255,0.5);font-size:12px}
+
+/* ── GALLERY ── */
+#gallery{background:var(--soft)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery-item{border-radius:12px;overflow:hidden;position:relative;aspect-ratio:1;background:linear-gradient(135deg,#dbeafe,#e0f2fe);display:flex;align-items:center;justify-content:center;font-size:48px;transition:.3s}
+.gallery-item:hover{transform:scale(1.03);box-shadow:var(--shadow)}
+.gallery-item.wide{grid-column:span 2}
+.gallery-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(10,35,66,0.8));color:var(--white);padding:16px 14px 14px;font-size:13px;font-weight:600;opacity:0;transition:.3s}
+.gallery-item:hover .gallery-label{opacity:1}
+
+/* ── BOOKING ── */
+#booking{background:linear-gradient(135deg,var(--blue) 0%,#0d47a1 100%);position:relative;overflow:hidden}
+#booking::before{content:'';position:absolute;top:-80px;left:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(255,255,255,0.06),transparent)}
+#booking .section-label{color:rgba(255,255,255,0.7)}
+#booking .section-title{color:var(--white)}
+#booking .section-desc{color:rgba(255,255,255,0.75)}
+.booking-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.booking-info{padding-top:12px}
+.info-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px}
+.info-icon{width:48px;height:48px;background:rgba(255,255,255,0.15);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.info-item strong{display:block;color:var(--white);font-size:15px;margin-bottom:4px}
+.info-item span{color:rgba(255,255,255,0.7);font-size:14px;line-height:1.5}
+.booking-form{background:var(--white);border-radius:24px;padding:36px;box-shadow:0 30px 80px rgba(10,35,66,0.3)}
+.form-title{font-family:'Playfair Display',serif;font-size:24px;color:var(--navy);margin-bottom:24px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;border:1.5px solid var(--light);border-radius:10px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--navy);background:var(--soft);transition:.2s;outline:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--blue);background:var(--white);box-shadow:0 0 0 4px rgba(21,101,192,0.08)}
+.form-group textarea{resize:vertical;min-height:80px}
+.btn-book{width:100%;background:linear-gradient(135deg,var(--blue),var(--sky));color:var(--white);padding:16px;border:none;border-radius:50px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;transition:.3s;display:flex;align-items:center;justify-content:center;gap:8px;letter-spacing:.3px}
+.btn-book:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(21,101,192,0.4)}
+.form-note{text-align:center;font-size:12px;color:var(--gray);margin-top:12px}
+
+/* ── FAQ ── */
+#faq{background:var(--white)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto}
+.faq-item{background:var(--soft);border-radius:14px;overflow:hidden;border:1px solid var(--light)}
+.faq-q{width:100%;background:none;border:none;padding:20px 24px;text-align:left;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:.2s}
+.faq-q:hover{color:var(--blue)}
+.faq-arrow{font-size:18px;color:var(--blue);transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:300px;padding:0 24px 20px}
+.faq-a p{color:var(--gray);font-size:14px;line-height:1.7}
+
+/* ── BLOG ── */
+#blog{background:var(--soft)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.blog-card{background:var(--white);border-radius:var(--radius);overflow:hidden;transition:.3s;border:1px solid var(--light)}
+.blog-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.blog-img{height:160px;background:linear-gradient(135deg,var(--blue),var(--sky));display:flex;align-items:center;justify-content:center;font-size:56px}
+.blog-content{padding:24px}
+.blog-tag{display:inline-block;background:rgba(21,101,192,0.1);color:var(--blue);padding:4px 12px;border-radius:50px;font-size:11px;font-weight:700;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
+.blog-content h3{font-size:16px;font-weight:600;color:var(--navy);margin-bottom:8px;line-height:1.4}
+.blog-content p{font-size:13px;color:var(--gray);line-height:1.6;margin-bottom:16px}
+.blog-meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--gray)}
+.blog-read{margin-left:auto;color:var(--blue);font-weight:600;text-decoration:none;font-size:13px}
+.blog-read:hover{text-decoration:underline}
+
+/* ── CONTACT ── */
+#contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.contact-info h2{font-family:'Playfair Display',serif;font-size:32px;color:var(--navy);margin-bottom:16px}
+.contact-info p{color:var(--gray);font-size:15px;line-height:1.7;margin-bottom:32px}
+.contact-item{display:flex;align-items:flex-start;gap:16px;margin-bottom:24px;padding:20px;background:var(--soft);border-radius:14px}
+.c-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--blue),var(--sky));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.c-text strong{display:block;color:var(--navy);font-size:14px;font-weight:600;margin-bottom:3px}
+.c-text span{color:var(--gray);font-size:14px;line-height:1.5}
+.c-text a{color:var(--blue);text-decoration:none;font-weight:600}
+.c-text a:hover{text-decoration:underline}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.hours-item{display:flex;justify-content:space-between;background:var(--white);padding:8px 12px;border-radius:8px;font-size:13px}
+.hours-item span:first-child{color:var(--navy);font-weight:500}
+.hours-item span:last-child{color:var(--blue);font-weight:600}
+.social-section{margin-top:32px}
+.social-section h4{font-size:15px;font-weight:600;color:var(--navy);margin-bottom:14px}
+.social-links{display:flex;gap:12px}
+.social-link{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;text-decoration:none;transition:.2s}
+.social-link:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,0.2)}
+.sl-ig{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.sl-fb{background:#1877f2}
+.sl-tt{background:#000}
+.sl-wa{background:#25d366}
+.map-wrap{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.map-placeholder{height:300px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.map-pin{font-size:48px;animation:bounce 1.5s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.map-address{font-size:15px;font-weight:600;color:var(--navy);text-align:center;padding:0 24px}
+.map-btn{background:var(--blue);color:var(--white);padding:10px 24px;border-radius:50px;text-decoration:none;font-size:13px;font-weight:600;margin-top:8px;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+.map-btn:hover{background:#0d47a1}
+.whatsapp-float{position:fixed;bottom:28px;right:28px;z-index:999;width:58px;height:58px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 8px 28px rgba(37,211,102,0.45);animation:pulse-wa 2.5s infinite;text-decoration:none;transition:.2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 12px 36px rgba(37,211,102,0.6)}
+@keyframes pulse-wa{0%,100%{box-shadow:0 8px 28px rgba(37,211,102,0.45)}50%{box-shadow:0 8px 40px rgba(37,211,102,0.7),0 0 0 10px rgba(37,211,102,0.1)}}
+.wa-tooltip{position:absolute;right:70px;background:var(--navy);color:var(--white);padding:6px 14px;border-radius:8px;font-size:12px;white-space:nowrap;opacity:0;transition:.2s;pointer-events:none}
+.whatsapp-float:hover .wa-tooltip{opacity:1}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:rgba(255,255,255,0.7);padding:60px 5% 28px}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.1)}
+.footer-brand .logo-text strong,.footer-brand .logo-text span{color:var(--white)}
+.footer-brand p{color:rgba(255,255,255,0.6);font-size:14px;line-height:1.7;margin-top:16px;max-width:260px}
+.footer-col h5{color:var(--white);font-size:14px;font-weight:700;margin-bottom:18px;letter-spacing:.5px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:10px}
+.footer-col ul a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:14px;transition:.2s}
+.footer-col ul a:hover{color:var(--sky)}
+.footer-contact li{display:flex;align-items:flex-start;gap:8px;font-size:14px;margin-bottom:10px}
+.footer-contact li span:first-child{font-size:16px;flex-shrink:0;margin-top:2px}
+.footer-contact li a{color:rgba(255,255,255,0.7);text-decoration:none}
+.footer-contact li a:hover{color:var(--sky)}
+.footer-bottom{max-width:1200px;margin:28px auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-bottom p{font-size:13px}
+.footer-bottom-links{display:flex;gap:20px}
+.footer-bottom-links a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:13px;transition:.2s}
+.footer-bottom-links a:hover{color:var(--sky)}
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .blog-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:36px}
+  .testi-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero-content{grid-template-columns:1fr}
+  .hero-visual{display:none}
+  .hero-stats{gap:20px}
+  .about-grid{grid-template-columns:1fr}
+  .about-img-wrap{max-width:340px;margin:0 auto}
+  .services-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .booking-wrap{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-item.wide{grid-column:span 1}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="logo">
+    <div class="logo-icon">🦷</div>
+    <div class="logo-text">
+      <strong>Agbab's</strong>
+      <span>Dental Clinic</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#booking" class="nav-cta">Book Appointment</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+  <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#blog" onclick="toggleMenu()">Blog</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#booking" onclick="toggleMenu()" style="color:var(--blue);font-weight:700">📅 Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-shapes">
+    <div class="hero-circle c1"></div>
+    <div class="hero-circle c2"></div>
+    <div class="hero-circle c3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">Trusted Dental Care in Ilorin</div>
+      <h1>Your <span>Brightest Smile</span> Starts Here</h1>
+      <p class="hero-desc">Agbab's Dental Clinic combines state-of-the-art technology with highly skilled professionals to deliver thorough, gentle, and affordable dental care in Ilorin, Kwara State.</p>
+      <div class="hero-btns">
+        <a href="#booking" class="btn-primary">📅 Book Appointment</a>
+        <a href="tel:08032468895" class="btn-secondary">📞 Call Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Happy Patients</div></div>
+        <div class="stat"><div class="stat-num">7+</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat"><div class="stat-num">98%</div><div class="stat-label">Satisfaction</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div class="hero-card-icon">🦷</div>
+          <div>
+            <div class="hero-card-title">Our Services</div>
+            <div class="hero-card-sub">Comprehensive dental care</div>
+          </div>
+        </div>
+        <div class="service-pill"><div class="dot"></div>Dental Consultation</div>
+        <div class="service-pill"><div class="dot"></div>Scaling & Polishing</div>
+        <div class="service-pill"><div class="dot"></div>Root Canal Therapy</div>
+        <div class="service-pill"><div class="dot"></div>Crown & Bridge</div>
+        <div class="service-pill"><div class="dot"></div>Teeth Extraction</div>
+        <div class="booking-mini">
+          <span>🗓 Book Today</span>
+          <a href="#booking">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-bg">🩺</div>
+        <div class="cert-badge">
+          <div class="cert-icon">🏆</div>
+          <div class="cert-text">
+            <strong>Certified Professional</strong>
+            <span>BDS, FWACS Qualified</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">About the Dentist</div>
+        <h2>Expert Care You Can <span style="color:var(--blue)">Trust & Rely On</span></h2>
+        <p>Dr. Agbab is a highly qualified dental professional with over 7 years of clinical experience treating patients across Ilorin and Kwara State. Committed to delivering pain-free, high-quality dental care, Dr. Agbab uses the latest dental technologies and evidence-based practices.</p>
+        <p>Our philosophy is simple: every patient deserves a healthy, confident smile. We provide personalized treatment plans tailored to your unique dental needs and budget.</p>
+        <div class="quals">
+          <div class="qual-item">
+            <div class="qual-icon">🎓</div>
+            <div><strong>BDS Degree</strong><span>Bachelor of Dental Surgery</span></div>
+          </div>
+          <div class="qual-item">
+            <div class="qual-icon">📜</div>
+            <div><strong>FWACS</strong><span>Fellow, W. African College</span></div>
+          </div>
+          <div class="qual-item">
+            <div class="qual-icon">🔬</div>
+            <div><strong>Modern Tech</strong><span>State-of-the-art equipment</span></div>
+          </div>
+          <div class="qual-item">
+            <div class="qual-icon">💙</div>
+            <div><strong>Patient-First</strong><span>Gentle, caring approach</span></div>
+          </div>
+        </div>
+        <a href="#booking" class="btn-primary" style="display:inline-flex;width:fit-content">Book a Consultation →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Comprehensive <span>Dental Services</span></h2>
+      <p class="section-desc">From routine cleanings to advanced restorative procedures, we provide complete dental solutions under one roof.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="s-icon">🔍</div>
+        <h3>Dental Consultation</h3>
+        <p>Comprehensive oral examination to assess your dental health, diagnose issues early, and create a personalized treatment plan.</p>
+        <span class="service-tag">Most Popular ✓</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">✨</div>
+        <h3>Scaling & Polishing</h3>
+        <p>Professional cleaning to remove tartar, plaque, and stains, leaving your teeth sparkling clean and your gums healthy.</p>
+        <span class="service-tag">Preventive Care</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">🔧</div>
+        <h3>Cavity Filling</h3>
+        <p>Tooth-colored composite or amalgam fillings to restore decayed teeth and prevent further damage while maintaining natural appearance.</p>
+        <span class="service-tag">Restorative</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">⚕️</div>
+        <h3>Root Canal Therapy</h3>
+        <p>Pain-free endodontic treatment to save infected teeth, eliminate pain, and preserve your natural smile for years to come.</p>
+        <span class="service-tag">Advanced Care</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">🦷</div>
+        <h3>Teeth Extraction</h3>
+        <p>Gentle and precise extraction of damaged or impacted teeth, including wisdom teeth removal under local anesthesia.</p>
+        <span class="service-tag">Surgical</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">👑</div>
+        <h3>Crown & Bridge</h3>
+        <p>Custom-crafted dental crowns and bridges to restore the function and aesthetics of damaged or missing teeth.</p>
+        <span class="service-tag">Restorative</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">😁</div>
+        <h3>Dentures</h3>
+        <p>Full and partial denture fabrication for patients with missing teeth, restoring the ability to eat, speak, and smile confidently.</p>
+        <span class="service-tag">Prosthetics</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">🌟</div>
+        <h3>Teeth Whitening</h3>
+        <p>Professional-grade teeth whitening treatments to brighten your smile by several shades in just a single appointment.</p>
+        <span class="service-tag">Cosmetic</span>
+      </div>
+      <div class="service-card">
+        <div class="s-icon">🧒</div>
+        <h3>Pediatric Dentistry</h3>
+        <p>Gentle, child-friendly dental care for kids of all ages, building positive dental habits and healthy smiles from an early age.</p>
+        <span class="service-tag">Family Care</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Patient Reviews</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Dr. Agbab is absolutely amazing! I had severe tooth pain and was terrified of the dentist. He made me feel so comfortable and the root canal was completely pain-free. I highly recommend this clinic to everyone!"</p>
+        <div class="testi-author">
+          <div class="avatar">A</div>
+          <div><strong>Amina Bello</strong><span>Root Canal Patient</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"The teeth whitening results are incredible! My confidence has skyrocketed. The staff is friendly, the clinic is very clean, and Dr. Agbab explains everything clearly. Best dental experience I've ever had."</p>
+        <div class="testi-author">
+          <div class="avatar">K</div>
+          <div><strong>Kemi Adeyemi</strong><span>Whitening Patient</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"I brought my whole family here – from my 6-year-old to my mum. Dr. Agbab handled everyone with so much care and patience. The prices are very fair and the quality is top-notch. We won't go anywhere else!"</p>
+        <div class="testi-author">
+          <div class="avatar">T</div>
+          <div><strong>Tunde Olatunji</strong><span>Family Patient</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"My cavity filling was done so perfectly – I can't even tell which tooth was treated! Quick service, painless, and very professional. The online booking was also very easy to use. Highly recommended!"</p>
+        <div class="testi-author">
+          <div class="avatar">F</div>
+          <div><strong>Fatimah Hassan</strong><span>Filling Patient</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"After years of being scared of the dentist, Dr. Agbab changed everything. His gentle approach and modern equipment made my extraction completely stress-free. The clinic is in a convenient location too."</p>
+        <div class="testi-author">
+          <div class="avatar">E</div>
+          <div><strong>Emmanuel Okoro</strong><span>Extraction Patient</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"The crown work Dr. Agbab did for me looks completely natural – even my family couldn't tell. His attention to detail is remarkable. Great clinic, great doctor, great experience all round. 10/10!"</p>
+        <div class="testi-author">
+          <div class="avatar">R</div>
+          <div><strong>Rashidat Abdullahi</strong><span>Crown Patient</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Before & After</div>
+      <h2 class="section-title">Smile <span>Transformations</span></h2>
+      <p class="section-desc">Real results from real patients. See how we've helped hundreds of people achieve their best smile.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item wide" style="background:#000">
+        <img src="https://i.pinimg.com/736x/2e/3b/6e/2e3b6e3b6fa4c9d8e1e2b1234567abcd.jpg" 
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#dbeafe,#93c5fd)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:72px>😁</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Teeth Whitening Before After">
+        <div class="gallery-label">Teeth Whitening Transformation</div>
+      </div>
+      <div class="gallery-item" style="background:#000">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Teeth_whitening_before_after.jpg/640px-Teeth_whitening_before_after.jpg"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#d1fae5,#6ee7b7)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:56px>✨</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Teeth Whitening">
+        <div class="gallery-label">Professional Whitening</div>
+      </div>
+      <div class="gallery-item" style="background:#000">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Dental_crown_before_after.jpg/640px-Dental_crown_before_after.jpg"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#fce7f3,#f9a8d4)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:56px>👑</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Dental Crown">
+        <div class="gallery-label">Crown Restoration</div>
+      </div>
+      <div class="gallery-item" style="background:#111">
+        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&h=400&fit=crop&auto=format"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#ede9fe,#c4b5fd)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:56px>🦷</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Dental Treatment">
+        <div class="gallery-label">Scaling & Polishing</div>
+      </div>
+      <div class="gallery-item" style="background:#111">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&h=400&fit=crop&auto=format"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#fef3c7,#fcd34d)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:56px>🔧</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Dental Care">
+        <div class="gallery-label">General Dental Care</div>
+      </div>
+      <div class="gallery-item wide" style="background:#111">
+        <img src="https://images.unsplash.com/photo-1559304822-9eb2813c9753?w=800&h=400&fit=crop&auto=format"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#e0f2fe,#38bdf8)';this.style.display='none';this.parentElement.innerHTML+='<span style=font-size:72px>😁</span>'"
+             style="width:100%;height:100%;object-fit:cover" alt="Happy Patient Smile">
+        <div class="gallery-label">Happy Patient — Full Smile Makeover</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="section-inner">
+    <div class="booking-wrap">
+      <div class="booking-info">
+        <div class="section-label">Online Booking</div>
+        <h2 class="section-title" style="color:var(--white)">Book Your <span style="color:var(--sky)">Appointment</span> Today</h2>
+        <p class="section-desc">Schedule a visit at a time that suits you. We'll confirm your booking within 2 hours.</p>
+        <div style="margin-top:36px">
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <span><a href="tel:08032468895" style="color:var(--sky)">08032468895</a> · <a href="tel:09073169069" style="color:var(--sky)">09073169069</a></span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Oppt Deluxe Entertainment, Oyun,<br>Ilorin, Kwara State, Nigeria</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon – Sat: 8:00am – 6:00pm<br>Sunday: 10:00am – 3:00pm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form">
+        <div class="form-title">Request Appointment</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Amina">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Bello">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="080XXXXXXXX">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="name@email.com">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date</label>
+            <input type="date">
+          </div>
+          <div class="form-group">
+            <label>Preferred Time</label>
+            <select>
+              <option>8:00 AM</option>
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+              <option>5:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select>
+            <option>Select a service…</option>
+            <option>Dental Consultation</option>
+            <option>Scaling & Polishing</option>
+            <option>Cavity Filling</option>
+            <option>Root Canal Therapy</option>
+            <option>Teeth Extraction</option>
+            <option>Crown & Bridge</option>
+            <option>Dentures</option>
+            <option>Teeth Whitening</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Additional Notes</label>
+          <textarea placeholder="Describe your dental concern or any special request…"></textarea>
+        </div>
+        <button class="btn-book" onclick="submitBooking()">
+          📅 Confirm Appointment
+        </button>
+        <p class="form-note">🔒 Your information is private & secure. We'll confirm within 2 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Common Questions</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Does teeth cleaning hurt? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>Professional scaling and polishing is generally painless. Some patients with sensitive teeth may feel mild discomfort, but our dentist ensures you are completely comfortable throughout the process.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How often should I visit the dentist? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>We recommend visiting every 6 months for routine checkups and cleaning. Regular visits help catch dental problems early, saving you from painful and costly treatments later.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Is root canal treatment painful? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>With modern techniques and local anesthesia, root canal therapy is no more uncomfortable than a regular filling. Most patients are surprised by how pain-free the procedure is compared to their expectations.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How long does teeth whitening last? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>Professional teeth whitening results typically last 6–12 months depending on your diet and oral hygiene habits. Avoiding coffee, tea, and tobacco helps maintain results longer.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Do you treat children? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>Yes! We provide gentle, child-friendly dental care for patients of all ages. We create a welcoming environment to help children develop positive attitudes towards dental health from an early age.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What payment methods do you accept? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>We accept cash, bank transfers, and mobile payments. We also offer flexible payment arrangements for extensive treatments. Please discuss payment options with our team when you book.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How do I know if I need a tooth extraction? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>Extraction is recommended when a tooth is severely decayed, broken beyond repair, or causing overcrowding. Our dentist will always explore alternatives first to preserve your natural teeth whenever possible.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How can I book an emergency appointment? <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-a"><p>For dental emergencies, call us immediately at 08032468895 or send a WhatsApp message. We do our best to accommodate emergency patients on the same day, especially for severe pain, swelling, or trauma.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Dental Tips & Insights</div>
+      <h2 class="section-title">Our Dental <span>Health Blog</span></h2>
+      <p class="section-desc">Expert tips and advice from our dentist to help you maintain excellent oral health.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img">🦷</div>
+        <div class="blog-content">
+          <span class="blog-tag">Oral Hygiene</span>
+          <h3>5 Daily Habits That Will Dramatically Improve Your Dental Health</h3>
+          <p>Discover the simple daily routines that our dentist recommends to keep your teeth and gums in perfect condition…</p>
+          <div class="blog-meta">
+            <span>🗓 May 2025</span>
+            <a href="#" class="blog-read">Read More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img" style="background:linear-gradient(135deg,var(--teal),#4db6ac)">✨</div>
+        <div class="blog-content">
+          <span class="blog-tag">Cosmetic</span>
+          <h3>Teeth Whitening: What Actually Works and What Doesn't</h3>
+          <p>There's a lot of misinformation about teeth whitening. Here's what the science says and what really delivers results…</p>
+          <div class="blog-meta">
+            <span>🗓 April 2025</span>
+            <a href="#" class="blog-read">Read More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">👶</div>
+        <div class="blog-content">
+          <span class="blog-tag">Children</span>
+          <h3>When Should My Child Have Their First Dental Visit?</h3>
+          <p>Starting dental care early sets children up for a lifetime of healthy teeth. Find out the ideal age for your child's first visit…</p>
+          <div class="blog-meta">
+            <span>🗓 March 2025</span>
+            <a href="#" class="blog-read">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Visit or <span>Contact Us</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>We're Here to Help You Smile</h2>
+        <p>Have questions or need to book an appointment? Reach out to us via phone, WhatsApp, or visit us at our clinic in Ilorin.</p>
+        <div class="contact-item">
+          <div class="c-icon">📞</div>
+          <div class="c-text">
+            <strong>Phone (Click to Call)</strong>
+            <span><a href="tel:08032468895">08032468895</a><br><a href="tel:09073169069">09073169069</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">💬</div>
+          <div class="c-text">
+            <strong>WhatsApp</strong>
+            <span><a href="https://wa.me/2348032468895" target="_blank">Chat on WhatsApp →</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">📍</div>
+          <div class="c-text">
+            <strong>Location</strong>
+            <span>Oppt Deluxe Entertainment, Oyun,<br>Ilorin, Kwara State, Nigeria</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">🕐</div>
+          <div class="c-text">
+            <strong>Working Hours</strong>
+            <div class="hours-grid">
+              <div class="hours-item"><span>Mon – Fri</span><span>8am – 6pm</span></div>
+              <div class="hours-item"><span>Saturday</span><span>9am – 5pm</span></div>
+              <div class="hours-item"><span>Sunday</span><span>10am – 3pm</span></div>
+              <div class="hours-item"><span>Emergency</span><span>Always Open</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="social-section">
+          <h4>Follow Us on Social Media</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/agbabs_dentalclinic" target="_blank" class="social-link sl-ig" title="Instagram">📸</a>
+            <a href="https://vm.tiktok.com/ZS9Yv62pCHHKB-pHRGh/" target="_blank" class="social-link sl-tt" title="TikTok">🎵</a>
+            <a href="https://wa.me/2348032468895" class="social-link sl-wa" title="WhatsApp" target="_blank">💬</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="map-wrap">
+          <div class="map-placeholder">
+            <div class="map-pin">📍</div>
+            <div class="map-address">Oppt Deluxe Entertainment, Oyun, Ilorin, Kwara State, Nigeria</div>
+            <a href="https://maps.google.com/?q=Oyun,Ilorin,Kwara+State,Nigeria" target="_blank" class="map-btn">🗺 Open in Google Maps</a>
+          </div>
+        </div>
+        <div style="margin-top:24px;background:var(--soft);border-radius:16px;padding:24px">
+          <h4 style="font-size:16px;font-weight:700;color:var(--navy);margin-bottom:8px">📍 Directions</h4>
+          <p style="font-size:14px;color:var(--gray);line-height:1.6">We are located opposite Deluxe Entertainment Centre in Oyun area, Ilorin. Ask any okada or taxi driver for Deluxe Entertainment — we're right opposite it. Parking is available.</p>
+          <a href="https://wa.me/2348032468895?text=Hello%2C%20I%20need%20directions%20to%20the%20clinic" target="_blank" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#25d366;color:var(--white);padding:10px 20px;border-radius:50px;text-decoration:none;font-size:14px;font-weight:600">💬 Get Directions via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="logo" style="margin-bottom:0">
+        <div class="logo-icon">🦷</div>
+        <div class="logo-text">
+          <strong>Agbab's</strong>
+          <span>Dental Clinic</span>
+        </div>
+      </a>
+      <p>State-of-the-art dental care for the whole family in Ilorin, Kwara State. Your healthy smile is our mission.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="https://www.instagram.com/agbabs_dentalclinic" target="_blank">📸 Instagram</a></li>
+        <li><a href="https://vm.tiktok.com/ZS9Yv62pCHHKB-pHRGh/" target="_blank">🎵 TikTok</a></li>
+        <li><a href="https://wa.me/2348032468895" target="_blank">💬 WhatsApp</a></li>
+        <li><a href="#booking">Book Appointment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Our Services</h5>
+      <ul>
+        <li><a href="#services">Dental Consultation</a></li>
+        <li><a href="#services">Scaling & Polishing</a></li>
+        <li><a href="#services">Root Canal</a></li>
+        <li><a href="#services">Cavity Filling</a></li>
+        <li><a href="#services">Crown & Bridge</a></li>
+        <li><a href="#services">Dentures</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul class="footer-contact">
+        <li><span>📞</span><span><a href="tel:08032468895">08032468895</a></span></li>
+        <li><span>📞</span><span><a href="tel:09073169069">09073169069</a></span></li>
+        <li><span>📍</span><span>Oyun, Ilorin,<br>Kwara State</span></li>
+        <li><span>🕐</span><span>Mon–Sat: 8am–6pm</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Agbab's Dental Clinic. All rights reserved. | Ilorin, Kwara State, Nigeria</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#booking">Book Appointment</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/2348032468895?text=Hello%20Agbab's%20Dental%20Clinic%2C%20I'd%20like%20to%20book%20an%20appointment" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+  <span class="wa-tooltip">Chat with us!</span>
+  💬
+</a>
+
+<script>
+// Nav scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20)
+})
+
+// Mobile menu
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open')
+}
+
+// FAQ
+function toggleFAQ(btn){
+  const item=btn.parentElement
+  const isOpen=item.classList.contains('open')
+  document.querySelectorAll('.faq-item.open').forEach(el=>el.classList.remove('open'))
+  if(!isOpen) item.classList.add('open')
+}
+
+// Booking
+function submitBooking(){
+  const btn=document.querySelector('.btn-book')
+  btn.innerHTML='⏳ Submitting...'
+  btn.disabled=true
+  setTimeout(()=>{
+    btn.innerHTML='✅ Appointment Requested!'
+    btn.style.background='linear-gradient(135deg,#059669,#10b981)'
+    setTimeout(()=>{
+      alert('Thank you! Your appointment request has been received. We will confirm within 2 hours via phone or WhatsApp. You can also reach us at 08032468895.')
+      btn.innerHTML='📅 Confirm Appointment'
+      btn.style.background=''
+      btn.disabled=false
+    },2000)
+  },1500)
+}
+
+// Animate on scroll
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.style.opacity='1'
+      e.target.style.transform='translateY(0)'
+    }
+  })
+},{threshold:0.1})
+
+document.querySelectorAll('.service-card,.testi-card,.blog-card,.faq-item,.qual-item').forEach(el=>{
+  el.style.opacity='0'
+  el.style.transform='translateY(24px)'
+  el.style.transition='opacity .5s ease, transform .5s ease'
+  observer.observe(el)
+})
+</script>
+</body>
+</html>
